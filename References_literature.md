@@ -6,8 +6,8 @@
 ### One-sentence summary
 
 ### To note points
-
-
+* a
+* b  
 -----
 
 ## Example

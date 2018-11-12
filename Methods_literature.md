@@ -2,7 +2,7 @@
 
 ## scmap: projection of single-cell rna-seq data across data sets
 Presented in Journal Club (Alexis) Nov 9
-# ## ### 
+
 [Pubmed](https://www.ncbi.nlm.nih.gov/pubmed/?term=scmap%3A+projection+of+single-cell+rna-seq+data+across+data+sets)
 
 ### One-sentence summary

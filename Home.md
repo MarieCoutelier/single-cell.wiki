@@ -7,4 +7,5 @@ The library gathers interesting single-cell papers together with URLs and PDFs w
 It is divided into the following sections:
 
 ### [[Methods|Methods_literature]]
+### [[References|References_literature]]
 ### Neuroscience
